@@ -35,14 +35,15 @@ claude mcp add --transport http datawatongchal https://datawatongchal.com/mcp
 ```
 
 **ChatGPT**
-웹(chatgpt.com)에서만 추가할 수 있고, 모바일 앱에서는 추가할 수 없습니다. 아래는 2026년 11월 OpenAI 안내 기준이며, 메뉴 이름은 영문 화면 기준입니다.
+웹(chatgpt.com)에서만 추가할 수 있고, 모바일 앱에서는 추가할 수 없습니다. 아래는 2026년 11월 30일 한국어 화면에서 직접 연결해 확인한 순서입니다.
 
-1. [chatgpt.com/plugins](https://chatgpt.com/plugins)(Plugins)로 갑니다.
-2. 더하기(+) 버튼 → **Add custom MCP server**를 누릅니다.
-3. 이름을 적고(설명은 선택), **Connection**의 서버 주소 칸에 `https://datawatongchal.com/mcp` 를 넣습니다.
-4. 인증은 **No authentication**을 고릅니다.
-5. 안내문을 읽고 **I understand and want to continue**에 표시한 뒤 **Create as a plugin**을 누릅니다.
-6. 새 대화에서 입력창에 `@`를 치고 방금 만든 플러그인을 고른 다음 질문합니다.
+1. 설정 → **플러그인**으로 갑니다([chatgpt.com/plugins](https://chatgpt.com/plugins)).
+2. 오른쪽 위 **추가** → **사용자 지정 MCP 서버 추가**를 누릅니다.
+3. 이름을 적고(설명은 선택), **연결**의 서버 URL 칸에 `https://datawatongchal.com/mcp` 를 넣습니다.
+4. 인증은 **인증 없음**을 고릅니다.
+5. 안내문을 읽고 **이해했으며 계속 진행하겠습니다**에 표시한 뒤 **플러그인으로 생성**을 누릅니다.
+6. 이어서 뜨는 창에서 **연결**을 누릅니다. 플러그인 화면의 **개인용** 탭에 방금 만든 플러그인이 보이면 된 것입니다.
+7. 새 대화에서 입력창에 `@`를 치고 방금 만든 플러그인을 고른 다음 질문합니다.
 
 OpenAI 안내에 따르면 사용자 지정 MCP 서버 연결은 Business·Enterprise·Edu 요금제에서 지원하고(워크스페이스에서는 관리자 권한이 필요할 수 있습니다), Pro는 읽기 전용 도구를 연결할 수 있습니다. 이 커넥터의 도구는 모두 읽기 전용입니다. 요금제와 메뉴는 바뀔 수 있으니 [OpenAI 도움말](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta)을 함께 확인하세요.
 
