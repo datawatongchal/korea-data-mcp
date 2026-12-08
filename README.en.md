@@ -11,6 +11,12 @@ Operated by Data & Insight (㈜데이터와통찰) — <https://datawatongchal.c
 - **Read-only.** Every tool only looks data up.
 - **Free** to use.
 
+**Start in three steps**
+
+1. Copy the address: `https://datawatongchal.com/mcp`
+2. Add it to your AI. Claude: Settings → Connectors → Add custom connector. ChatGPT (web): Settings → Plugins → Add → Add custom MCP server (no authentication). Full steps are in [Quick start](#quick-start).
+3. Ask right away, e.g. "Which neighborhood in Korea has the most cafés?"
+
 This repository is documentation only. It contains no server source code and does not redistribute any dataset — the connectors are a lookup service on top of data published by Korean public agencies, and every answer names its source.
 
 **36-second how-to video** (in Korean) — copy the connector address, connect it to Claude or ChatGPT, and ask right away

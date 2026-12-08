@@ -11,6 +11,12 @@ AI가 한국 공공데이터를 직접 조회할 수 있게 해 주는 원격 [M
 - **읽기 전용입니다.** 모든 도구는 조회만 합니다.
 - **무료**로 공개 운영합니다.
 
+**3단계로 시작하기**
+
+1. 주소를 복사합니다: `https://datawatongchal.com/mcp`
+2. AI에 붙입니다. Claude는 설정 → 커넥터 → 사용자 지정 커넥터 추가, ChatGPT(웹)는 설정 → 플러그인 → 추가 → 사용자 지정 MCP 서버 추가(인증 없음). 자세한 순서는 [바로 연결하기](#바로-연결하기)에 있습니다.
+3. 바로 묻습니다. 예: "전국에서 카페가 가장 많은 동네는 어디야?"
+
 **36초 사용법 영상** — 커넥터 주소를 복사해 Claude·ChatGPT에 연결하고 바로 물어보기까지
 
 <a href="https://youtube.com/shorts/laWN9W6MSPI"><img src="assets/video-thumbnail.jpg" alt="데이터와통찰 커넥터 36초 사용법 영상 (YouTube)" width="270"></a>
