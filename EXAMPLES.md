@@ -54,6 +54,18 @@ Questions you can ask as-is once a connector is added. Korean works best because
 - "이번 주 마감하는 창업 공고" — startup notices closing this week
 - "수원에서 월 30만 원 이하 창업보육센터 사무실" — incubator offices in Suwon under KRW 300,000 a month
 
+## 인구 · Population (`/mcp/population`)
+
+- "전국 시군구 중 65세 이상 비율이 가장 높은 곳 10곳" — the ten districts with the highest share of people aged 65 and over
+- "서울에서 20~39세 비율이 가장 높은 구는?" — which Seoul district has the highest share of people aged 20–39?
+- "우리나라 인구는 언제 가장 많았고 지금은 얼마나 줄었어?" — when did Korea's population peak, and how far has it fallen?
+
+## 공매 · Public auctions (`/mcp/auction`)
+
+- "지금 서울에서 입찰 중인 공매 아파트" — public auction apartments open for bidding in Seoul now
+- "최근 1년 압류재산 공매 낙찰가율을 시도별로" — winning ratios of seized-asset auctions by province over the past year
+- "공매로 나온 관용차는 얼마에 낙찰될까?" — how much do government vehicles sell for at public auction?
+
 ## 여러 분야 · Across fields (`/mcp`)
 
 통합 커넥터는 한 질문에 여러 분야의 도구를 함께 씁니다.

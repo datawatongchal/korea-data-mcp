@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.datawatongchal/korea-data",
   "title": "Korea Data (데이터와통찰)",
-  "description": "AI가 한국 공공데이터를 조회합니다: 조달·국방조달·상권·부동산·땅·공시지가·기업·공시·수출입·창업지원",
-  "version": "1.0.1",
+  "description": "AI가 한국 공공데이터를 조회합니다: 조달·국방조달·상권·부동산·땅·공시지가·기업·공시·수출입·창업지원·인구·공매",
+  "version": "1.0.2",
   "websiteUrl": "https://datawatongchal.com/mcp/docs",
   "icons": [
     {

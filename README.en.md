@@ -2,13 +2,13 @@
 
 [한국어](README.md) | **English**
 
-Remote [MCP](https://modelcontextprotocol.io) connectors that let an AI assistant query Korean public data: government procurement, defense procurement, local businesses, real-estate transactions, land parcels, official land prices, companies, corporate filings, trade statistics and startup support programs.
+Remote [MCP](https://modelcontextprotocol.io) connectors that let an AI assistant query Korean public data: government procurement, defense procurement, local businesses, real-estate transactions, land parcels, official land prices, companies, corporate filings, trade statistics, startup support programs, population and public auctions.
 
 Operated by Data & Insight (㈜데이터와통찰) — <https://datawatongchal.com>
 
 - **Nothing to install.** Remote servers over Streamable HTTP.
 - **No sign-up, no API key.** Add the URL and start asking.
-- **Read-only.** Every tool only looks data up.
+- **Lookup only.** Every tool just looks data up, except `request_data`, which submits a data request when you agree to it.
 - **Free** to use.
 
 **Start in three steps**
@@ -51,7 +51,7 @@ Custom servers can be added on the web (chatgpt.com) only, not in the mobile app
 6. Select **Connect** in the dialog that follows. The plugin then appears under the personal tab of the Plugins page.
 7. In a new conversation, type `@` in the prompt box, pick the plugin you just created and ask your question.
 
-According to OpenAI, custom MCP server connections are available on Business, Enterprise and Edu plans (a workspace may require admin permission), and Pro can connect read-only tools. Every tool in these connectors is read-only. Plans and menus change, so check the [OpenAI help article](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta) as well.
+According to OpenAI, custom MCP server connections are available on Business, Enterprise and Edu plans (a workspace may require admin permission), and Pro can connect read-only tools. Every tool in these connectors is read-only except `request_data`, which submits a data request. Plans and menus change, so check the [OpenAI help article](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta) as well.
 
 **Other clients**
 Any client that supports remote Streamable HTTP MCP servers should work with the URL alone. Check your client's documentation for the exact syntax.
@@ -60,23 +60,27 @@ If tools do not show up, refresh the tool list in the connector settings and sta
 
 ## Connectors
 
-One all-in-one connector and ten single-field connectors. Tool-name prefixes tell you the field.
+One all-in-one connector and twelve single-field connectors. Tool-name prefixes tell you the field.
 
 | Field | URL | Tools | What it covers |
 |---|---|---|---|
-| **All-in-one** | `https://datawatongchal.com/mcp` | 44 | Everything below in a single connector. New fields are added automatically. |
+| **All-in-one** | `https://datawatongchal.com/mcp` | 54 | Everything below in a single connector. New fields are added automatically. |
 | Procurement | `https://datawatongchal.com/mcp/g2b` | 8 | KONEPS (나라장터): order plans → pre-specifications → bid notices → awards → contracts |
 | Defense procurement | `https://datawatongchal.com/mcp/d2b` | 3 | DAPA defense e-procurement (a separate system from KONEPS) |
 | Local businesses | `https://datawatongchal.com/mcp/store` | 4 | About 2.7 million operating shops by administrative district and industry |
-| Real estate | `https://datawatongchal.com/mcp/realestate` | 4 | About 24 million actual transactions since 2020, plus commercial rent and vacancy |
+| Real estate | `https://datawatongchal.com/mcp/realestate` | 5 | About 24 million actual transactions since 2020, plus commercial rent and vacancy and registered developers |
 | Land (Pointology) | `https://datawatongchal.com/mcp/pointology` | 3 | Everything about one coordinate: land category, official land price, zoning, satellite observations |
 | Land prices | `https://datawatongchal.com/mcp/landprice` | 3 | 2026 official individual land prices for about 35.9 million parcels nationwide: most and least expensive land, regional distribution, single parcels |
 | Companies | `https://datawatongchal.com/mcp/corp` | 4 | About 550,000 workplaces from National Pension data, plus Data Voucher suppliers |
 | Filings | `https://datawatongchal.com/mcp/dart` | 4 | DART disclosure filings and listed-company financials |
 | Trade | `https://datawatongchal.com/mcp/trade` | 4 | Customs export/import statistics since 2015 by item (HS 10-digit), country and month |
 | Startup support | `https://datawatongchal.com/mcp/startup` | 7 | Support program notices, incubator space, free courses, location data |
+| Population | `https://datawatongchal.com/mcp/population` | 3 | Resident registration population since 2011, by neighborhood, sex and 5-year age group |
+| Public auctions | `https://datawatongchal.com/mcp/auction` | 4 | Current Onbid (KAMCO) listings and winning bids since 2005; court auctions are not included |
 
-Counts are approximate, as of November 2026. An introduction page for each field is at `https://datawatongchal.com/connectors/{all|g2b|d2b|store|realestate|pointology|landprice|corp|dart|trade|startup}`.
+Tool counts per field cover that field's own tools. Every connector also has two shared tools, `onto_describe` and `onto_resolve`, and the real-estate connector also includes the land price (`lp_`) and public auction (`auc_`) tools.
+
+Counts are approximate, as of December 2026. An introduction page for each field is at `https://datawatongchal.com/connectors/{all|g2b|d2b|store|realestate|pointology|landprice|corp|dart|trade|startup|population|auction}`.
 
 ## Tools
 
@@ -117,6 +121,7 @@ Counts are approximate, as of November 2026. An introduction page for each field
 | `re_deals` | Individual transaction records |
 | `re_complex` | One apartment complex: price by floor area, jeonse-to-price ratio, recent deals |
 | `re_commercial` | Retail and office rent per ㎡, vacancy rate and investment return |
+| `re_developers` | Registered real-estate developers, their reported projects, violations and sanctions |
 
 ### Land (Pointology) — `point_`
 
@@ -173,10 +178,29 @@ Counts are approximate, as of November 2026. An introduction page for each field
 | `startup_notice` | Full text of one notice |
 | `startup_location` | Location data for a region: rent, vacancy, key money, shop-count trend |
 
+### Population — `pop_`
+
+| Tool | What it returns |
+|---|---|
+| `pop_stats` | One area's population: total, male, female, 5-year age groups, elderly share, median age |
+| `pop_rank` | Ranking of sub-areas by population, change or age structure |
+| `pop_trend` | Population trend since 2011 and the peak |
+
+### Public auctions — `auc_`
+
+| Tool | What it returns |
+|---|---|
+| `auc_items` | Items open or scheduled for bidding (property, vehicles, goods): appraisal, minimum bid, failed rounds, bid period |
+| `auc_detail` | One property in detail: key registry entries, leases, appraisal, remaining bid rounds |
+| `auc_results` | Bid results since 2005: winning price, ratio to appraisal, number of bidders |
+| `auc_stats` | Number of sales and median winning ratio by year, month, region and use |
+
 ### Shared
 
 | Tool | What it does |
 |---|---|
+| `onto_describe` | Concept dictionary for each field: concepts and units, code systems, how to read the numbers. Available on every connector. |
+| `onto_resolve` | Turns a word into each field's codes and links them (legal ↔ administrative districts, business number ↔ stock code, industries, HS items). Available on every connector. |
 | `request_data` | Sends a request for data that is not available yet. Works only when the user agrees and provides an email address. Available on the all-in-one and procurement connectors. |
 
 ## Data sources and freshness
@@ -186,13 +210,15 @@ Counts are approximate, as of November 2026. An introduction page for each field
 | Procurement | Public Procurement Service, KONEPS (data.go.kr OpenAPI) | 2023-01-01 – today | Notices hourly; pre-specifications every 3 h; awards and order plans every 6 h; contracts daily |
 | Defense procurement | DAPA defense e-procurement (data.go.kr) | 2023-01 – | Daily |
 | Local businesses | Small Enterprise and Market Service, shop information (data.go.kr) | 2023-03 – | One edition per quarter |
-| Real estate | Ministry of Land, Infrastructure and Transport, actual transaction prices (data.go.kr OpenAPI); Korea Real Estate Board R-ONE commercial rental survey | 2020-01 – | Daily (last 3 months re-fetched for late filings and cancellations); rental survey quarterly |
+| Real estate | Ministry of Land, Infrastructure and Transport, actual transaction prices (data.go.kr OpenAPI); Korea Real Estate Board R-ONE commercial rental survey; MOLIT real-estate developer registry | 2020-01 – | Daily (last 3 months re-fetched for late filings and cancellations); rental survey quarterly; developer registry monthly |
 | Land | Data & Insight's own Sentinel-1/Sentinel-2 archive; MOLIT V-World; Ministry of Environment land cover map; MAFRA Farm Map; others | Korean Peninsula; NDVI since 2019 | Each value carries its own source and date |
 | Land prices | MOLIT official individual land prices (V-World spatial data download) | 2026 (as of January 1) | Yearly |
 | Companies | National Pension Service workplace data; K-Data Data Voucher supplier list (data.go.kr) | Monthly editions from 2026-01 | Monthly |
 | Filings | Financial Supervisory Service, DART OpenAPI | Filings: last 3 years; financials: 2015 – (incl. quarterly) | Daily |
 | Trade | Korea Customs Service trade statistics (data.go.kr) | 2015 – ; about 245 countries; USD; 10-day flash since 2016 | Monthly |
 | Startup support | KISED K-Startup, startup space platform and startup education; MSS Bizinfo; SME public purchasing portal | Current notices; about 420 spaces and 340 courses | Daily |
+| Population | Ministry of the Interior and Safety resident registration statistics (via KOSIS) | Year-end since 2011; month-end this year | Monthly |
+| Public auctions | KAMCO next-generation Onbid (data.go.kr) | Current listings; winning bids since 2005 | Daily |
 
 ## Things to know before you trust a number
 
@@ -206,6 +232,8 @@ The connectors return organized data and notes on how to read it. The judgment i
 - **Land prices** — Official land prices are set by the government for taxes and charges. They are not market prices and are usually lower. The cheapest parcels are usually roads and forest land in remote mountains.
 - **Filings** — Filings are written by the filers; the Financial Supervisory Service does not guarantee their accuracy.
 - **Trade** — Amounts are in USD. 10-day flash figures are preliminary.
+- **Population** — Based on resident registration, which can differ from the number of people actually living in an area.
+- **Public auctions** — Onbid public auctions only; court auctions are not included. The winning ratio is relative to the appraisal. Check the original Onbid notice before bidding.
 - **Everything** — For investment or business decisions, check the original source and the situation on the ground. The connectors do not give buy or sell opinions.
 
 ## Example questions
