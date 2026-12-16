@@ -51,7 +51,7 @@ claude mcp add --transport http datawatongchal https://datawatongchal.com/mcp
 6. 이어서 뜨는 창에서 **연결**을 누릅니다. 플러그인 화면의 **개인용** 탭에 방금 만든 플러그인이 보이면 된 것입니다.
 7. 새 대화에서 입력창에 `@`를 치고 방금 만든 플러그인을 고른 다음 질문합니다.
 
-OpenAI 안내에 따르면 사용자 지정 MCP 서버 연결은 Business·Enterprise·Edu 요금제에서 지원하고(워크스페이스에서는 관리자 권한이 필요할 수 있습니다), Pro는 읽기 전용 도구를 연결할 수 있습니다. 이 커넥터의 도구는 `request_data`(데이터 요청 접수) 하나를 빼고 모두 읽기 전용입니다. 요금제와 메뉴는 바뀔 수 있으니 [OpenAI 도움말](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta)을 함께 확인하세요.
+ChatGPT 무료 요금제에서도 사용할 수 있습니다(2026년 12월 확인). 회사·학교 워크스페이스에서는 관리자 권한이 필요할 수 있습니다. 이 커넥터의 도구는 `request_data`(데이터 요청 접수) 하나를 빼고 모두 읽기 전용입니다. 요금제와 메뉴는 바뀔 수 있으니 [OpenAI 도움말](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta)을 함께 확인하세요.
 
 **그 밖의 클라이언트**
 Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소만 넣으면 됩니다. 설정 문법은 각 클라이언트 문서를 확인하세요.

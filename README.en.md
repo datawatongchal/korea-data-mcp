@@ -51,7 +51,7 @@ Custom servers can be added on the web (chatgpt.com) only, not in the mobile app
 6. Select **Connect** in the dialog that follows. The plugin then appears under the personal tab of the Plugins page.
 7. In a new conversation, type `@` in the prompt box, pick the plugin you just created and ask your question.
 
-According to OpenAI, custom MCP server connections are available on Business, Enterprise and Edu plans (a workspace may require admin permission), and Pro can connect read-only tools. Every tool in these connectors is read-only except `request_data`, which submits a data request. Plans and menus change, so check the [OpenAI help article](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta) as well.
+This also works on the free ChatGPT plan (confirmed in December 2026). A company or school workspace may require admin permission. Every tool in these connectors is read-only except `request_data`, which submits a data request. Plans and menus change, so check the [OpenAI help article](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta) as well.
 
 **Other clients**
 Any client that supports remote Streamable HTTP MCP servers should work with the URL alone. Check your client's documentation for the exact syntax.
