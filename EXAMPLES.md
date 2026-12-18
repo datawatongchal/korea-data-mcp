@@ -9,6 +9,7 @@ Questions you can ask as-is once a connector is added. Korean works best because
 - "5천만 원 이하 정보시스템 공고 중 지금 입찰할 수 있는 것" — open IT-system bid notices under KRW 50 million
 - "올해 나라장터에서 가장 많이 수주한 기업 순위" — top vendors on KONEPS this year
 - "지금 의견 접수 중인 GIS 관련 사전규격" — GIS pre-specifications currently open for comment
+- "경남 드론 사업에 컨소시엄으로 같이 들어갈 업체 후보" — consortium partner candidates for a drone project in Gyeongnam
 
 ## 국방조달 · Defense procurement (`/mcp/d2b`)
 

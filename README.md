@@ -65,7 +65,7 @@ Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소�
 | 분야 | 주소 | 도구 수 | 다루는 것 |
 |---|---|---|---|
 | **데이터와통찰(통합)** | `https://datawatongchal.com/mcp` | 54 | 아래 전부를 커넥터 하나로. 분야가 늘면 저절로 더해집니다. |
-| 조달 | `https://datawatongchal.com/mcp/g2b` | 8 | 나라장터: 발주계획 → 사전규격 → 입찰공고 → 낙찰 → 계약 |
+| 조달 | `https://datawatongchal.com/mcp/g2b` | 9 | 나라장터: 발주계획 → 사전규격 → 입찰공고 → 낙찰 → 계약 |
 | 국방조달 | `https://datawatongchal.com/mcp/d2b` | 3 | 방위사업청 국방전자조달(나라장터와 별개) |
 | 상권 | `https://datawatongchal.com/mcp/store` | 4 | 영업 중인 가게 약 270만 곳, 행정동·업종별 |
 | 부동산 | `https://datawatongchal.com/mcp/realestate` | 5 | 2020년부터 실거래 약 2,400만 건, 상가·오피스 임대료와 공실률, 부동산개발업체 |
@@ -95,6 +95,7 @@ Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소�
 | `g2b_contracts` | 계약: 금액, 방법, 기간, 업체 지분, 수요기관 |
 | `g2b_breakdown` | 그룹별 건수와 금액(월·분야·기관·지역·금액대, 직접 정한 묶음) |
 | `g2b_bid_timeline` | 한 사업의 경과(발주계획부터 계약까지) |
+| `g2b_partners` | 컨소시엄(공동수급) 파트너 후보: 비슷한 사업을 따 본 업체, 공동수급 경험, 주로 계약한 지역, 자주 손잡는 상대. 조달 커넥터에서 먼저 시험 중이라 통합 커넥터에는 아직 없습니다 |
 
 ### 국방조달 — `d2b_`
 
