@@ -64,7 +64,7 @@ One all-in-one connector and twelve single-field connectors. Tool-name prefixes 
 
 | Field | URL | Tools | What it covers |
 |---|---|---|---|
-| **All-in-one** | `https://datawatongchal.com/mcp` | 54 | Everything below in a single connector. New fields are added automatically. |
+| **All-in-one** | `https://datawatongchal.com/mcp` | 55 | Everything below in a single connector. New fields are added automatically. |
 | Procurement | `https://datawatongchal.com/mcp/g2b` | 9 | KONEPS (나라장터): order plans → pre-specifications → bid notices → awards → contracts |
 | Defense procurement | `https://datawatongchal.com/mcp/d2b` | 3 | DAPA defense e-procurement (a separate system from KONEPS) |
 | Local businesses | `https://datawatongchal.com/mcp/store` | 4 | About 2.7 million operating shops by administrative district and industry |
@@ -95,7 +95,7 @@ Counts are approximate, as of December 2026. An introduction page for each field
 | `g2b_contracts` | Contracts: amount, method, period, vendor shares, ordering agency |
 | `g2b_breakdown` | Counts and amounts by group (month, field, agency, region, price band, or your own segments) |
 | `g2b_bid_timeline` | The history of one project from order plan to contract |
-| `g2b_partners` | Consortium (joint-bid) partner candidates: companies that won similar contracts, their joint-bid history, main regions and frequent partners. In trial on the procurement connector only, not yet in the all-in-one connector |
+| `g2b_partners` | Consortium (joint-bid) partner candidates: companies that won similar contracts, their joint-bid history, main regions and frequent partners |
 
 ### Defense procurement — `d2b_`
 
