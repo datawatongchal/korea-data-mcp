@@ -65,7 +65,7 @@ Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소�
 | 분야 | 주소 | 도구 수 | 다루는 것 |
 |---|---|---|---|
 | **데이터와통찰(통합)** | `https://datawatongchal.com/mcp` | 55 | 아래 전부를 커넥터 하나로. 분야가 늘면 저절로 더해집니다. |
-| 조달 | `https://datawatongchal.com/mcp/g2b` | 9 | 나라장터: 발주계획 → 사전규격 → 입찰공고 → 낙찰 → 계약 |
+| 조달 | `https://datawatongchal.com/mcp/g2b` | 9 | 나라장터: 발주계획 → 사전규격 → 입찰공고 → 낙찰 → 계약. 다른 분야 도구도 모두 함께 들어 있고, 안내가 입찰하는 회사 순서로 되어 있습니다 |
 | 국방조달 | `https://datawatongchal.com/mcp/d2b` | 3 | 방위사업청 국방전자조달(나라장터와 별개) |
 | 상권 | `https://datawatongchal.com/mcp/store` | 4 | 영업 중인 가게 약 270만 곳, 행정동·업종별 |
 | 부동산 | `https://datawatongchal.com/mcp/realestate` | 5 | 2020년부터 실거래 약 2,400만 건, 상가·오피스 임대료와 공실률, 부동산개발업체 |
@@ -78,7 +78,7 @@ Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소�
 | 인구 | `https://datawatongchal.com/mcp/population` | 3 | 2011년부터 주민등록 인구, 읍면동·성별·5세별 |
 | 공매 | `https://datawatongchal.com/mcp/auction` | 4 | 온비드의 지금 공매 물건과 2005년부터의 낙찰 결과(법원경매는 아님) |
 
-분야별 도구 수는 그 분야의 도구만 센 것입니다. 모든 커넥터에는 공통 도구 `onto_describe`·`onto_resolve` 2개가 더 있고, 부동산 커넥터에는 공시지가(`lp_`)와 공매(`auc_`) 도구도 함께 들어 있습니다.
+분야별 도구 수는 그 분야의 도구만 센 것입니다. 모든 커넥터에는 공통 도구 `onto_describe`·`onto_resolve` 2개가 더 있고, 조달 커넥터에는 통합과 같은 도구 전부가, 부동산 커넥터에는 공시지가(`lp_`)와 공매(`auc_`) 도구도 함께 들어 있습니다.
 
 건수는 2026년 12월 기준 어림값입니다. 분야별 소개 페이지는 `https://datawatongchal.com/connectors/{all|g2b|d2b|store|realestate|pointology|landprice|corp|dart|trade|startup|population|auction}` 입니다.
 

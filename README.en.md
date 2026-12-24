@@ -65,7 +65,7 @@ One all-in-one connector and twelve single-field connectors. Tool-name prefixes 
 | Field | URL | Tools | What it covers |
 |---|---|---|---|
 | **All-in-one** | `https://datawatongchal.com/mcp` | 55 | Everything below in a single connector. New fields are added automatically. |
-| Procurement | `https://datawatongchal.com/mcp/g2b` | 9 | KONEPS (나라장터): order plans → pre-specifications → bid notices → awards → contracts |
+| Procurement | `https://datawatongchal.com/mcp/g2b` | 9 | KONEPS (나라장터): order plans → pre-specifications → bid notices → awards → contracts. Also includes every other field's tools, with guidance ordered for bidding companies |
 | Defense procurement | `https://datawatongchal.com/mcp/d2b` | 3 | DAPA defense e-procurement (a separate system from KONEPS) |
 | Local businesses | `https://datawatongchal.com/mcp/store` | 4 | About 2.7 million operating shops by administrative district and industry |
 | Real estate | `https://datawatongchal.com/mcp/realestate` | 5 | About 24 million actual transactions since 2020, plus commercial rent and vacancy and registered developers |
@@ -78,7 +78,7 @@ One all-in-one connector and twelve single-field connectors. Tool-name prefixes 
 | Population | `https://datawatongchal.com/mcp/population` | 3 | Resident registration population since 2011, by neighborhood, sex and 5-year age group |
 | Public auctions | `https://datawatongchal.com/mcp/auction` | 4 | Current Onbid (KAMCO) listings and winning bids since 2005; court auctions are not included |
 
-Tool counts per field cover that field's own tools. Every connector also has two shared tools, `onto_describe` and `onto_resolve`, and the real-estate connector also includes the land price (`lp_`) and public auction (`auc_`) tools.
+Tool counts per field cover that field's own tools. Every connector also has two shared tools, `onto_describe` and `onto_resolve`, the procurement connector includes the full all-in-one tool set, and the real-estate connector also includes the land price (`lp_`) and public auction (`auc_`) tools.
 
 Counts are approximate, as of December 2026. An introduction page for each field is at `https://datawatongchal.com/connectors/{all|g2b|d2b|store|realestate|pointology|landprice|corp|dart|trade|startup|population|auction}`.
 
