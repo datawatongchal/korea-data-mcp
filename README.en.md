@@ -45,9 +45,16 @@ The same directory also has **조달 데이터와통찰** (procurement). It incl
 
 ## Videos
 
-**Korean public data in ChatGPT (38 seconds, in Korean)** — starts on the plugin page, then asks about tenders and apartment prices
-
-<a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="38-second video of asking about Korean public data in ChatGPT with the 데이터와통찰 plugin (YouTube, Korean)" width="270"></a>
+<table>
+<tr>
+<td align="center"><a href="https://youtube.com/shorts/uYt5e3pDpEc"><img src="assets/video-connect.jpg" alt="41-second video on connecting 데이터와통찰 from the ChatGPT and Claude plugin directories (YouTube, Korean)" width="250"></a></td>
+<td align="center"><a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="38-second video of asking about Korean public data in ChatGPT with the 데이터와통찰 plugin (YouTube, Korean)" width="250"></a></td>
+</tr>
+<tr>
+<td align="center"><b>How to connect (41 seconds, Korean)</b><br>Find and connect it in the ChatGPT and Claude directories</td>
+<td align="center"><b>Asking in ChatGPT (38 seconds, Korean)</b><br>Tenders and apartment prices, asked and answered</td>
+</tr>
+</table>
 
 <details>
 <summary><b>8 videos by field</b> — connecting to Claude and building a small app, 40 to 60 seconds each, in Korean</summary>

@@ -45,9 +45,16 @@ AI가 한국 공공데이터를 직접 조회할 수 있게 해 주는 원격 [M
 
 ## 영상으로 보기
 
-**ChatGPT에서 바로 묻는 공공데이터 (38초)** — 플러그인 화면에서 시작해 입찰공고와 아파트 매매가를 묻고 답을 받기까지
-
-<a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="ChatGPT에서 데이터와통찰 플러그인으로 공공데이터를 묻는 38초 영상 (YouTube)" width="270"></a>
+<table>
+<tr>
+<td align="center"><a href="https://youtube.com/shorts/uYt5e3pDpEc"><img src="assets/video-connect.jpg" alt="ChatGPT와 Claude의 공식 플러그인 목록에서 데이터와통찰을 연결하는 41초 영상 (YouTube)" width="250"></a></td>
+<td align="center"><a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="ChatGPT에서 데이터와통찰 플러그인으로 공공데이터를 묻는 38초 영상 (YouTube)" width="250"></a></td>
+</tr>
+<tr>
+<td align="center"><b>연결하는 법 (41초)</b><br>ChatGPT·Claude 공식 플러그인 목록에서 찾아 연결하기</td>
+<td align="center"><b>ChatGPT에서 바로 묻기 (38초)</b><br>입찰공고와 아파트 매매가를 묻고 답 받기</td>
+</tr>
+</table>
 
 <details>
 <summary><b>분야별 활용 영상 8편</b> — Claude에 연결해 화면까지 만드는 40초~1분 영상</summary>
