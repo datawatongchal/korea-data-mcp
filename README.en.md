@@ -4,35 +4,80 @@
 
 Remote [MCP](https://modelcontextprotocol.io) connectors that let an AI assistant query Korean public data: government procurement, defense procurement, local businesses, real-estate transactions, land parcels, official land prices, companies, corporate filings, trade statistics, startup support programs, population and public auctions.
 
+**Listed in the official plugin directories of ChatGPT and Claude as "데이터와통찰".** Find it by name, connect, and ask.
+
 Operated by Data & Insight (㈜데이터와통찰) — <https://datawatongchal.com>
 
-- **Nothing to install.** Remote servers over Streamable HTTP.
-- **No sign-up, no API key.** Add the URL and start asking.
+- **Nothing to download.** Connect it inside the ChatGPT or Claude you already use.
+- **No Datawatongchal account and no API key.**
 - **Lookup only.** Every tool just looks data up, except `request_data`, which submits a data request when you agree to it.
 - **Free** to use.
 
-**Start in three steps**
+## Install
 
-1. Copy the address: `https://datawatongchal.com/mcp`
-2. Add it to your AI. Claude: Settings → Connectors → Add custom connector. ChatGPT (web): Settings → Plugins → Add → Add custom MCP server (no authentication). Full steps are in [Quick start](#quick-start).
-3. Ask right away, e.g. "Which neighborhood in Korea has the most cafés?"
+Pick your AI: [ChatGPT](#install-in-chatgpt) · [Claude](#install-in-claude) · [Claude Code and other clients](#connect-by-url)
+
+### Install in ChatGPT
+
+**[Open the 데이터와통찰 plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0f85a415d88191aafeadbfaceb4465)**
+
+1. Open **Plugins** in the ChatGPT sidebar ([chatgpt.com/plugins](https://chatgpt.com/plugins)).
+2. Search for `데이터와통찰` (copy and paste the Korean name).
+3. Open **데이터와통찰**, the one with the black DT logo, and select **Connect** (shown as **Install plugin** on some screens). If a dialog appears, select **Connect** again.
+4. In a new chat, pick `@데이터와통찰` and ask, e.g. `@데이터와통찰 Find this month's AI-related government tenders in Korea`
+
+Plugins work in ChatGPT on the web, desktop and mobile, on every plan ([OpenAI help](https://help.openai.com/articles/20001256)). A company or school workspace may have them turned off.
+
+### Install in Claude
+
+**[Open the Claude directory](https://claude.ai/directory)**
+
+1. Open the directory with the link above, or select **Plugins** in the Claude sidebar.
+2. Search for `데이터와통찰` (copy and paste the Korean name) and pick the one made by **(주)데이터와통찰**. It is labeled as a Community connector.
+3. Select **Connect to Claude** or **Add**, whichever the page shows.
+4. Ask in a new chat, e.g. `How many cafés are there in Seongsu-dong, Seoul?` If Claude doesn't use it, select **+** in the message box, then **Connectors**, and check that it is on.
+
+Works in Claude on the web, desktop and mobile ([Claude help](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)). On Team and Enterprise plans an organization owner has to add it first.
+
+The same directory also has **조달 데이터와통찰** (procurement). It includes the same tools for every field, with guidance ordered for bidding companies. If only one of the two shows up, connect that one. If neither does, [connect by URL](#connect-by-url).
+
+> Menu names can change. The ChatGPT steps (December 30, 2026) and the Claude search screen (December 24–26, 2026) were checked on the Korean-language web screens; the Claude connect button follows Claude's official documentation.
+
+## Videos
+
+**Korean public data in ChatGPT (38 seconds, in Korean)** — starts on the plugin page, then asks about tenders and apartment prices
+
+<a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="38-second video of asking about Korean public data in ChatGPT with the 데이터와통찰 plugin (YouTube, Korean)" width="270"></a>
+
+<details>
+<summary><b>8 videos by field</b> — connecting to Claude and building a small app, 40 to 60 seconds each, in Korean</summary>
+
+<br>
+
+| Field | Video |
+|---|---|
+| Procurement | [나라장터를 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/uZTV6BncxzM) |
+| Defense procurement | [국방조달을 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/NFZelIr2X0c) |
+| Local businesses | [우리 동네 가게를 아는 AI 를 만드는 방법](https://youtube.com/shorts/QMzmf3lIng0) |
+| Real estate | [부동산을 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/ypJOAh4YIz4) |
+| Land prices | [공시지가를 읽는 AI 를 만드는 방법](https://youtube.com/shorts/LZLqYmJBKac) |
+| Companies | [회사를 들여다보는 AI 를 만드는 방법](https://youtube.com/shorts/b6bYDYG59ag) |
+| Trade | [무역을 읽는 AI 를 만드는 방법](https://youtube.com/shorts/c1B5mzJnNYg) |
+| Population | [우리 동네 인구를 읽는 AI 를 만드는 방법](https://youtube.com/shorts/ZJrfDEHsf_A) |
+
+These videos show the older way of connecting, by entering the URL. The [Install](#install) steps above are simpler.
+
+</details>
 
 This repository is documentation only. It contains no server source code and does not redistribute any dataset — the connectors are a lookup service on top of data published by Korean public agencies, and every answer names its source.
 
-**36-second how-to video** (in Korean) — copy the connector address, connect it to Claude or ChatGPT, and ask right away
+## Connect by URL
 
-<a href="https://youtube.com/shorts/laWN9W6MSPI"><img src="assets/video-thumbnail.jpg" alt="Datawatongchal connector 36-second how-to video (YouTube, Korean)" width="270"></a>
-
-## Quick start
-
-Use the all-in-one connector unless you only need one field:
+Use this if your client has no plugin directory, or if you want a single field only. The address below covers every field; single-field addresses are in [Connectors](#connectors). None of them has a login.
 
 ```
 https://datawatongchal.com/mcp
 ```
-
-**Claude (claude.ai / Claude Desktop)**
-Settings → Connectors → Add custom connector → enter a name and the URL above. There is no login screen.
 
 **Claude Code**
 
@@ -40,21 +85,35 @@ Settings → Connectors → Add custom connector → enter a name and the URL ab
 claude mcp add --transport http datawatongchal https://datawatongchal.com/mcp
 ```
 
-**ChatGPT**
-Custom servers can be added on the web (chatgpt.com) only, not in the mobile apps. The steps below follow OpenAI's guidance as of November 2026.
-
-1. Go to Settings → **Plugins** ([chatgpt.com/plugins](https://chatgpt.com/plugins)).
-2. Select **Add** (top right) → **Add custom MCP server**.
-3. Enter a name (description optional) and, under **Connection**, the server URL `https://datawatongchal.com/mcp`.
-4. For authentication choose **No authentication**.
-5. Read the notice, tick **I understand and want to continue**, then select **Create as a plugin**.
-6. Select **Connect** in the dialog that follows. The plugin then appears under the personal tab of the Plugins page.
-7. In a new conversation, type `@` in the prompt box, pick the plugin you just created and ask your question.
-
-This also works on the free ChatGPT plan (confirmed in December 2026). A company or school workspace may require admin permission. Every tool in these connectors is read-only except `request_data`, which submits a data request. Plans and menus change, so check the [OpenAI help article](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta) as well.
-
 **Other clients**
 Any client that supports remote Streamable HTTP MCP servers should work with the URL alone. Check your client's documentation for the exact syntax.
+
+<details>
+<summary><b>Add by URL in Claude</b></summary>
+
+1. On the [connectors page](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**.
+2. Enter the server URL and select **Continue**.
+3. Check the name, choose **No sign-in**, and select **Add**.
+
+The Free plan allows one custom connector ([Claude help](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)).
+
+</details>
+
+<details>
+<summary><b>Add by URL in ChatGPT</b></summary>
+
+Custom servers can be added on the web (chatgpt.com) only. These steps were checked on the Korean-language screen on November 30, 2026; the labels below are translations.
+
+1. On the [Plugins](https://chatgpt.com/plugins) page, select **Add** (top right), then **Add custom MCP server**.
+2. Enter a name (description optional) and, under **Connection**, the server URL.
+3. For authentication choose **No authentication**.
+4. Read the notice, tick **I understand and want to continue**, then select **Create as a plugin**.
+5. Select **Connect** in the dialog that follows. The plugin then appears under the personal tab of the Plugins page.
+6. In a new chat, type `@`, pick the plugin you just created and ask your question.
+
+This also works on the free plan (confirmed in December 2026). A company or school workspace may require admin permission.
+
+</details>
 
 If tools do not show up, refresh the tool list in the connector settings and start a new conversation.
 

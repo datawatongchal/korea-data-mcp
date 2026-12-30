@@ -4,35 +4,80 @@
 
 AI가 한국 공공데이터를 직접 조회할 수 있게 해 주는 원격 [MCP](https://modelcontextprotocol.io) 커넥터입니다. 공공조달, 국방조달, 상권, 부동산 실거래, 땅, 공시지가, 기업, 공시, 수출입, 창업지원, 인구, 공매를 다룹니다.
 
+**ChatGPT와 Claude의 공식 플러그인 목록에 "데이터와통찰"로 올라 있습니다.** 이름으로 찾아 연결하고 바로 물으면 됩니다.
+
 운영: (주)데이터와통찰 — <https://datawatongchal.com>
 
-- **설치가 없습니다.** Streamable HTTP 방식의 원격 서버입니다.
-- **가입도 API 키도 없습니다.** 주소만 넣으면 바로 물어볼 수 있습니다.
+- **내려받을 프로그램이 없습니다.** 쓰던 ChatGPT나 Claude에서 연결만 합니다.
+- **데이터와통찰에 가입할 필요도, API 키도 없습니다.**
 - **조회용입니다.** 도구는 모두 조회만 합니다. 예외는 사용자가 동의할 때만 데이터 요청을 접수하는 `request_data` 하나입니다.
 - **무료**로 공개 운영합니다.
 
-**3단계로 시작하기**
+## 설치하기
 
-1. 주소를 복사합니다: `https://datawatongchal.com/mcp`
-2. AI에 붙입니다. Claude는 설정 → 커넥터 → 사용자 지정 커넥터 추가, ChatGPT(웹)는 설정 → 플러그인 → 추가 → 사용자 지정 MCP 서버 추가(인증 없음). 자세한 순서는 [바로 연결하기](#바로-연결하기)에 있습니다.
-3. 바로 묻습니다. 예: "전국에서 카페가 가장 많은 동네는 어디야?"
+쓰는 AI를 고르세요: [ChatGPT](#chatgpt에-설치하기) · [Claude](#claude에-설치하기) · [Claude Code와 그 밖의 프로그램](#주소로-직접-연결하기)
 
-**36초 사용법 영상** — 커넥터 주소를 복사해 Claude·ChatGPT에 연결하고 바로 물어보기까지
+### ChatGPT에 설치하기
 
-<a href="https://youtube.com/shorts/laWN9W6MSPI"><img src="assets/video-thumbnail.jpg" alt="데이터와통찰 커넥터 36초 사용법 영상 (YouTube)" width="270"></a>
+**[ChatGPT에서 데이터와통찰 플러그인 열기](https://chatgpt.com/plugins/plugin_asdk_app_6b0f85a415d88191aafeadbfaceb4465)**
+
+1. ChatGPT 왼쪽 메뉴에서 **플러그인**을 엽니다([chatgpt.com/plugins](https://chatgpt.com/plugins)).
+2. 검색창에 `데이터와통찰`을 넣습니다.
+3. 검은 DT 로고의 **데이터와통찰**을 눌러 상세 화면을 열고 **연결**을 누릅니다(화면에 따라 **플러그인 설치**로 나옵니다). 확인 창이 뜨면 한 번 더 **연결**을 누릅니다.
+4. 새 대화에서 `@데이터와통찰`을 고르고 질문합니다. 예: `@데이터와통찰 이번 달 나라장터에 올라온 인공지능 관련 입찰공고를 찾아줘`
+
+플러그인은 ChatGPT 웹·데스크톱·모바일에서, 요금제와 관계없이 쓸 수 있습니다([OpenAI 도움말](https://help.openai.com/articles/20001256)). 회사·학교 워크스페이스에서는 관리자가 막아 두었을 수 있습니다.
+
+### Claude에 설치하기
+
+**[Claude 디렉터리 열기](https://claude.ai/directory)**
+
+1. 위 링크로 **디렉터리**를 엽니다. Claude 왼쪽 메뉴의 **플러그인**으로도 갈 수 있습니다.
+2. 검색창(**플러그인 및 커넥터 검색**)에 `데이터와통찰`을 넣고, 제작이 **(주)데이터와통찰**인 것을 고릅니다. '커뮤니티' 커넥터로 표시됩니다.
+3. **연결**을 누릅니다(영어 화면에서는 **Connect to Claude** 또는 **Add**).
+4. 새 대화에서 바로 질문합니다. 예: `성수동에 카페가 몇 곳이야?` 데이터와통찰을 쓰지 않으면 입력창의 **+** → 커넥터에서 켜져 있는지 확인하세요.
+
+웹과 데스크톱 앱, 모바일 앱에서 쓸 수 있습니다([Claude 도움말](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)). Team·Enterprise 요금제에서는 조직 소유자가 먼저 추가해야 합니다.
+
+같은 목록에 **조달 데이터와통찰**도 있습니다. 모든 분야의 도구가 똑같이 들어 있고, 안내가 입찰하는 회사 순서로 되어 있습니다. 검색에 하나만 보이면 그것을 연결해도 됩니다. 둘 다 안 보이면 [주소로 직접 연결](#주소로-직접-연결하기)하세요.
+
+> 메뉴 이름은 바뀔 수 있습니다. ChatGPT 순서는 2026년 12월 30일, Claude의 검색 화면은 12월 24~26일에 한국어 웹 화면에서 확인했고, Claude의 연결 단추는 공식 문서를 따랐습니다.
+
+## 영상으로 보기
+
+**ChatGPT에서 바로 묻는 공공데이터 (38초)** — 플러그인 화면에서 시작해 입찰공고와 아파트 매매가를 묻고 답을 받기까지
+
+<a href="https://youtube.com/shorts/HJjUX5V7jS0"><img src="assets/video-chatgpt-plugin.jpg" alt="ChatGPT에서 데이터와통찰 플러그인으로 공공데이터를 묻는 38초 영상 (YouTube)" width="270"></a>
+
+<details>
+<summary><b>분야별 활용 영상 8편</b> — Claude에 연결해 화면까지 만드는 40초~1분 영상</summary>
+
+<br>
+
+| 분야 | 영상 |
+|---|---|
+| 조달 | [나라장터를 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/uZTV6BncxzM) |
+| 국방조달 | [국방조달을 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/NFZelIr2X0c) |
+| 상권 | [우리 동네 가게를 아는 AI 를 만드는 방법](https://youtube.com/shorts/QMzmf3lIng0) |
+| 부동산 | [부동산을 이해하는 AI 를 만드는 방법](https://youtube.com/shorts/ypJOAh4YIz4) |
+| 공시지가 | [공시지가를 읽는 AI 를 만드는 방법](https://youtube.com/shorts/LZLqYmJBKac) |
+| 기업 | [회사를 들여다보는 AI 를 만드는 방법](https://youtube.com/shorts/b6bYDYG59ag) |
+| 수출입 | [무역을 읽는 AI 를 만드는 방법](https://youtube.com/shorts/c1B5mzJnNYg) |
+| 인구 | [우리 동네 인구를 읽는 AI 를 만드는 방법](https://youtube.com/shorts/ZJrfDEHsf_A) |
+
+영상 속 연결 장면은 주소를 직접 넣는 예전 방식입니다. 지금은 위의 [설치하기](#설치하기) 순서가 더 간단합니다.
+
+</details>
 
 이 저장소는 소개 문서만 담고 있습니다. 서버 소스 코드는 없으며, 공공데이터를 재배포하지도 않습니다. 커넥터는 공공기관이 공개한 자료를 정리해 조회하게 해 주는 서비스이고, 답마다 출처를 밝힙니다.
 
-## 바로 연결하기
+## 주소로 직접 연결하기
 
-한 분야만 필요한 경우가 아니라면 통합 커넥터 하나만 붙이면 됩니다.
+플러그인 목록이 없는 프로그램을 쓰거나 한 분야만 붙이고 싶을 때의 방법입니다. 모든 분야가 든 통합 주소는 아래와 같고, 분야별 주소는 [커넥터 목록](#커넥터-목록)에 있습니다. 어느 주소든 로그인은 없습니다.
 
 ```
 https://datawatongchal.com/mcp
 ```
-
-**Claude (claude.ai / Claude 데스크톱)**
-설정 → 커넥터 → 사용자 지정 커넥터 추가 → 이름과 위 주소를 입력합니다. 인증 화면은 없습니다.
 
 **Claude Code**
 
@@ -40,21 +85,35 @@ https://datawatongchal.com/mcp
 claude mcp add --transport http datawatongchal https://datawatongchal.com/mcp
 ```
 
-**ChatGPT**
-웹(chatgpt.com)에서만 추가할 수 있고, 모바일 앱에서는 추가할 수 없습니다. 아래는 2026년 11월 30일 한국어 화면에서 직접 연결해 확인한 순서입니다.
+**그 밖의 프로그램**
+Streamable HTTP 원격 MCP 서버를 지원하면 주소만 넣으면 됩니다. 설정 문법은 각 프로그램의 문서를 확인하세요.
 
-1. 설정 → **플러그인**으로 갑니다([chatgpt.com/plugins](https://chatgpt.com/plugins)).
-2. 오른쪽 위 **추가** → **사용자 지정 MCP 서버 추가**를 누릅니다.
-3. 이름을 적고(설명은 선택), **연결**의 서버 URL 칸에 `https://datawatongchal.com/mcp` 를 넣습니다.
-4. 인증은 **인증 없음**을 고릅니다.
-5. 안내문을 읽고 **이해했으며 계속 진행하겠습니다**에 표시한 뒤 **플러그인으로 생성**을 누릅니다.
-6. 이어서 뜨는 창에서 **연결**을 누릅니다. 플러그인 화면의 **개인용** 탭에 방금 만든 플러그인이 보이면 된 것입니다.
-7. 새 대화에서 입력창에 `@`를 치고 방금 만든 플러그인을 고른 다음 질문합니다.
+<details>
+<summary><b>Claude에 주소로 추가하기</b></summary>
 
-ChatGPT 무료 요금제에서도 사용할 수 있습니다(2026년 12월 확인). 회사·학교 워크스페이스에서는 관리자 권한이 필요할 수 있습니다. 이 커넥터의 도구는 `request_data`(데이터 요청 접수) 하나를 빼고 모두 읽기 전용입니다. 요금제와 메뉴는 바뀔 수 있으니 [OpenAI 도움말](https://help.openai.com/en/articles/12584461-developer-mode-apps-and-full-mcp-connectors-in-chatgpt-beta)을 함께 확인하세요.
+1. [커넥터 화면](https://claude.ai/customize/connectors)에서 **추가** → **사용자 지정 커넥터 추가**를 누릅니다.
+2. 서버 주소를 넣고 **계속**을 누릅니다.
+3. 이름을 확인하고, 로그인 방식은 **로그인 없음**으로 둔 뒤 **추가**를 누릅니다.
 
-**그 밖의 클라이언트**
-Streamable HTTP 원격 MCP 서버를 지원하는 클라이언트라면 주소만 넣으면 됩니다. 설정 문법은 각 클라이언트 문서를 확인하세요.
+무료 요금제에서는 사용자 지정 커넥터를 하나만 추가할 수 있습니다([Claude 도움말](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)). 단추 이름은 영어 문서를 옮긴 것이라 한국어 화면과 조금 다를 수 있습니다.
+
+</details>
+
+<details>
+<summary><b>ChatGPT에 주소로 추가하기</b></summary>
+
+웹(chatgpt.com)에서만 추가할 수 있습니다. 2026년 11월 30일 한국어 화면에서 직접 연결해 확인한 순서입니다.
+
+1. [플러그인](https://chatgpt.com/plugins) 화면 오른쪽 위 **추가** → **사용자 지정 MCP 서버 추가**를 누릅니다.
+2. 이름을 적고(설명은 선택), **연결**의 서버 URL 칸에 주소를 넣습니다.
+3. 인증은 **인증 없음**을 고릅니다.
+4. 안내문을 읽고 **이해했으며 계속 진행하겠습니다**에 표시한 뒤 **플러그인으로 생성**을 누릅니다.
+5. 이어서 뜨는 창에서 **연결**을 누릅니다. 플러그인 화면의 **개인용** 탭에 보이면 된 것입니다.
+6. 새 대화에서 입력창에 `@`를 치고 방금 만든 플러그인을 고른 다음 질문합니다.
+
+무료 요금제에서도 됩니다(2026년 12월 확인). 회사·학교 워크스페이스에서는 관리자 권한이 필요할 수 있습니다.
+
+</details>
 
 도구가 불리지 않으면 커넥터 설정에서 도구 목록을 새로 고친 뒤 새 대화를 시작하세요.
 
